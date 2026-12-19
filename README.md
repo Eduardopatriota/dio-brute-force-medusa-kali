@@ -13,7 +13,7 @@ Conforme a proposta do desafio na DIO, o cenário de referência considera duas 
 * **Atacante / Auditor:** Kali Linux (`192.168.56.10` — exemplo de rede *host-only*)
 * **Alvo de Laboratório:** Metasploitable 2 / DVWA (`192.168.56.20` — exemplo de rede *host-only*)
 
-> Nota: este repositório consolida a documentação técnica, comandos de referência, limitações da ferramenta e recomendações defensivas do desafio. Caso você execute as VMs localmente, substitua os IPs pelos endereços atribuídos na sua interface *host-only* e anexe os prints em `images/`.
+> Nota: este repositório consolida a documentação técnica, comandos de referência, limitações da ferramenta e recomendações defensivas do desafio. Caso você execute as VMs localmente, substitua os IPs pelos endereços atribuídos na sua interface *host-only* 
 
 ### Descoberta e Reconhecimento
 Antes de qualquer teste de autenticação, o mapeamento de portas e versões identifica a superfície exposta:
